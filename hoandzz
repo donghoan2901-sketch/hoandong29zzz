@@ -1,0 +1,12 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Chào mừng!</title>
+</head>
+<body>
+  <h1>Chào mừng đến với trang web đầu tiên của tôi!</h1>
+  <p>Đây là web chạy bằng GitHub Pages miễn phí.</p>
+</body>
+</html>
